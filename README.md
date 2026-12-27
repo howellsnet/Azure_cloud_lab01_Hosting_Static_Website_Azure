@@ -85,29 +85,33 @@ Replace `yourname` with your own identifier.
 ### 1. Create the resource group
 
 1. Sign in to the [Azure Portal](https://portal.azure.com).
+   <img width="1260" height="563" alt="1_Storage Accounts Search " src="https://github.com/user-attachments/assets/3f63d0bb-3706-4ae7-a532-6ff97380243b" />
 2. Search for **Resource groups** and select **+ Create**.
+   <img width="776" height="602" alt="2_Storage acct Project details" src="https://github.com/user-attachments/assets/ceb7ca3b-ad16-4d31-971b-9d6463d25b33" />
 3. Choose your subscription, enter `rg-lab01-yourname`, and select **(US) East US**.
 4. Select **Review + create**, then **Create**.
 
 ### 2. Create the storage account
-
+<img width="1245" height="409" alt="3_Storage Account created" src="https://github.com/user-attachments/assets/1ab57d15-c2a4-48f8-8250-1cc40a6ff8b1" />
 1. Search for **Storage accounts** and select **+ Create**.
 2. On the **Basics** tab, enter:
+   <img width="776" height="602" alt="2_Storage acct Project details" src="https://github.com/user-attachments/assets/cd9c3d57-5083-4b83-9dff-6ce0dbb91c46" />
    - **Resource group:** `rg-lab01-yourname`
    - **Storage account name:** `stlab01yourname`
    - **Region:** (US) East US
    - **Performance:** Standard
    - **Redundancy:** Locally-redundant storage (LRS)
-3. Select **Review + create**, then **Create** once validation passes.
-4. Select **Go to resource**.
+4. Select **Review + create**, then **Create** once validation passes.
+5. Select **Go to resource**.
 
 ### 3. Enable static website hosting
-
+<img width="1264" height="535" alt="4_Static Website" src="https://github.com/user-attachments/assets/14768c0b-7c52-4b88-a890-31d52afe7fd2" />
 1. In the storage account menu, under **Data management**, select **Static website**.
 2. Set it to **Enabled**.
 3. Set **Index document name** to `index.html`.
 4. Set **Error document path** to `404.html`.
 5. Select **Save**, then copy the **Primary endpoint** URL.
+<img width="1251" height="533" alt="5_Enabling the Static website" src="https://github.com/user-attachments/assets/10249f7e-90d8-4f50-8743-2e081c26ee94" />
 
 ### 4. Create the website file
 
@@ -130,20 +134,24 @@ Save the following as `index.html`:
 </body>
 </html>
 ```
+<img width="1038" height="548" alt="8_Sample Index html file" src="https://github.com/user-attachments/assets/4c88e2ef-c5e3-4537-9f4b-96b376428fc8" />
 
 **Optional:** create a simple `404.html` to serve as a custom error page.
 
 ### 5. Upload the content
-
+<img width="1245" height="470" alt="6_Containers_Web" src="https://github.com/user-attachments/assets/22186e00-8913-4854-b218-7b67bbdca1cd" />
 1. In the storage account menu, under **Data storage**, select **Containers**.
 2. Open the `$web` container, which Azure created automatically.
 3. Select **Upload**, choose `index.html` (and `404.html` if you made one), then select **Upload**.
+<img width="924" height="379" alt="7_Index html file" src="https://github.com/user-attachments/assets/7c57b93b-0c92-45b5-8259-144787d1d173" />
 
 ## Validation
 
 Open the Primary endpoint URL in a new browser tab.
 
 **Expected result:** the page displays "Hello from the Cloud!"
+<img width="1045" height="305" alt="9_Static Website endpoint" src="https://github.com/user-attachments/assets/8ce7a9c7-1a16-4559-b4ca-1a44fa939438" />
+
 
 ## Security Considerations
 
