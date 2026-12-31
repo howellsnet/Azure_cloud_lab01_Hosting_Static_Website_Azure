@@ -1,15 +1,17 @@
 # Lab 01: Hosting a Static Website in Azure
 
 ![Azure](https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4)
-![Level](https://img.shields.io/badge/Level-Beginner-green)
-![Time](https://img.shields.io/badge/Time-30%20minutes-lightgrey)
+
 
 **Author:** Howells Ekwueme
 
 ## 🎥 Watch Me Complete This Lab Here!
-<https://loom.com/share/ab204a2a12d34d48ab03b5030730259d>
+👉 [![Watch the video](<img width="1225" height="569" alt="Lab1_thumbnail" src="https://github.com/user-attachments/assets/3f97f191-91df-421a-bc1e-88bfefe91885" />
+)](<https://loom.com/share/ab204a2a12d34d48ab03b5030730259d>)
 
-## Overview
+
+
+## 📌 Overview
 
 This lab deploys a public website using the static website feature of Azure Blob Storage. There are no servers to build or patch: Azure runs the infrastructure, and I supply the content.
 
